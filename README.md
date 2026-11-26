@@ -52,6 +52,7 @@ Then open http://localhost:8757.
 | File | What it does |
 | --- | --- |
 | `index.html`, `style.css` | Page layout and looks |
+| `icon-*.png`, `maskable-512.png`, `apple-touch-icon.png` | The app icon (a rocket and the moon) |
 | `js/data.js` | Rocket stages, upgrades, achievements (tune prices here) |
 | `js/mathset.js`, `mathset.css` | Which questions to ask and the settings card (same copy in Type Blaster) |
 | `js/game.js` | Game rules and saving |

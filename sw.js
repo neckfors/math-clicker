@@ -1,10 +1,10 @@
 // Bump VERSION on every release so players get the "New version available" bar.
-const VERSION = '1.5.0';
+const VERSION = '1.5.1';
 const CACHE = 'math-clicker-' + VERSION;
 const FILES = [
   './', 'index.html', 'style.css', 'mathset.css', 'manifest.json',
   'js/data.js', 'js/mathset.js', 'js/game.js', 'js/ui.js', 'js/update.js', 'js/fx.js', 'js/stars.js',
-  'icon-192.png', 'icon-512.png',
+  'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png',
 ];
 
 // No skipWaiting here: the new version waits until the player taps Update.
